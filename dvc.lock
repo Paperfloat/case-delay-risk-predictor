@@ -478,20 +478,20 @@ stages:
     outs:
     - path: models/orissa_aft_2019-02-28.json
       hash: md5
-      md5: 2e3aa9112820c40e64195ddde52ac494
-      size: 10521844
+      md5: 9253d711c47732d1f2f192ace2c1c2cb
+      size: 9533043
     - path: models/orissa_aft_feature_columns.json
       hash: md5
       md5: 6a633dba774dc40842840869759baf9c
       size: 4788
     - path: models/orissa_aft_meta.json
       hash: md5
-      md5: 0f2b9bfc1d11e1203e388eedd6a06e70
+      md5: 7e8482bb938696f91b176f28b10ca5d3
       size: 758
     - path: reports/orissa_survival_fairness_2019-02-28.csv
       hash: md5
-      md5: 77ada34044d7c5c313e08d66590063d4
-      size: 2601
+      md5: 280197c22558bb990995b5dd6e3bc0a4
+      size: 2611
   train_bihar:
     cmd: python scripts/train_survival.py --state bihar
     deps:
@@ -513,20 +513,20 @@ stages:
     outs:
     - path: models/bihar_aft_2019-05-31.json
       hash: md5
-      md5: 3273ad09d2ccea95988c085e3033fe25
-      size: 7294182
+      md5: c3b195dcf1fe91375e829bb99a98c8b9
+      size: 8926944
     - path: models/bihar_aft_feature_columns.json
       hash: md5
       md5: 39c94f7b6cdf8345b5c174b37909f1d2
       size: 5434
     - path: models/bihar_aft_meta.json
       hash: md5
-      md5: dac2928aa876b04aa0c00a1cb10ec591
+      md5: 6300fbfb49c47dc00155ad00e25edfd3
       size: 753
     - path: reports/bihar_survival_fairness_2019-05-31.csv
       hash: md5
-      md5: 49ef4a3c2c63b6f0f73ea24edb5ef543
-      size: 3731
+      md5: 90ad526c2b12798b46434a25979dd0f2
+      size: 3719
   features@delhi_survival:
     cmd: python scripts/pipeline/features.py --state delhi_survival
     deps:
